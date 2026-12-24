@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.VBox?>
+
+<BorderPane xmlns="http://javafx.com/javafx/21"
+            xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="org.example.kejarn4.controller.MainController"
+            stylesheets="@../css/style.css"
+            styleClass="app-root">
+
+    <left>
+        <VBox styleClass="sidebar" spacing="4" prefWidth="220">
+            <Label text="Kejar N4" styleClass="app-title"/>
+            <Label text="Persiapan JLPT N4" styleClass="app-subtitle"/>
+
+            <Button fx:id="dashboardButton" text="Dashboard" onAction="#handleMenuClick"
+                    styleClass="menu-button, menu-button-active" maxWidth="Infinity"/>
+            <Button fx:id="materiButton" text="Materi Pembelajaran" onAction="#handleMenuClick"
+                    styleClass="menu-button" maxWidth="Infinity"/>
+            <Button text="Kosakata (Kotoba)" onAction="#handleMenuClick"
+                    styleClass="menu-button" maxWidth="Infinity"/>
+            <Button text="Tata Bahasa (Bunpou)" onAction="#handleMenuClick"
+                    styleClass="menu-button" maxWidth="Infinity"/>
+            <Button text="Flashcard" onAction="#handleMenuClick"
+                    styleClass="menu-button" maxWidth="Infinity"/>
+            <Button text="Latihan dan Evaluasi" onAction="#handleMenuClick"
+                    styleClass="menu-button" maxWidth="Infinity"/>
+            <Button text="Progress Belajar" onAction="#handleMenuClick"
+                    styleClass="menu-button" maxWidth="Infinity"/>
+            <Button text="Pengaturan" onAction="#handleMenuClick"
+                    styleClass="menu-button" maxWidth="Infinity"/>
+            <Button text="Tentang Aplikasi" onAction="#handleMenuClick"
+                    styleClass="menu-button" maxWidth="Infinity"/>
+        </VBox>
+    </left>
+
+    <center>
+        <VBox styleClass="content" spacing="12">
+            <Label fx:id="pageTitle" text="Dashboard" styleClass="page-title"/>
+            <Label fx:id="pageText" text="Halaman ini akan dibuat pada tahap berikutnya."
+                   styleClass="page-text"/>
+            <fx:include fx:id="materialPane" source="material-view.fxml" VBox.vgrow="ALWAYS"/>
+        </VBox>
+    </center>
+</BorderPane>
