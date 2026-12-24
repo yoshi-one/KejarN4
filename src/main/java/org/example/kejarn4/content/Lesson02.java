@@ -187,6 +187,40 @@ public class Lesson02 implements LessonContent {
                 {"Memulai pembicaraan dengan ragu:", "", "あのう", "そう", "どうぞ"},
                 {"Salam kepada tetangga atau rekan baru:", "", "これから おせわに なります。", "そうですか。", "ちがいます。"}
         }, "Pilih ungkapan sesuai situasinya.");
+        // Tambahan: 15 soal
+        add(quiz, new String[][]{
+                {"Bentuk lebih halus dari みやげ (oleh-oleh):", "", "おみやげ", "ごみやげ", "みやげお"},
+                {"Apa fungsi お pada kata ini?", "おみやげ", "membuat ucapan lebih halus", "membuat pertanyaan", "menyatakan milik"}
+        }, "お di depan kata benda membuat ucapan lebih sopan.");
+        add(quiz, new String[][]{
+                {"Apa arti akhiran ini?", "～ご", "bahasa", "orang", "umur"},
+                {"\"Kamus bahasa Jepang\":", "", "にほんごの じしょ", "にほんじんの じしょ", "じしょの にほんご"}
+        }, "ご berarti bahasa, じん berarti orang.");
+        add(quiz, new String[][]{
+                {"Jawaban yang tepat:", "これは CDですか、ラジオですか。", "CDです。", "はい、CDです。", "はい、そうです。"}
+        }, "Pertanyaan pilihan dijawab langsung dengan pilihannya.");
+        add(quiz, new String[][]{
+                {"Apa artinya?", "そう", "begitu", "bukan", "silakan"}
+        }, "そう berarti begitu, seperti pada そうです.");
+        add(quiz, new String[][]{
+                {"Diucapkan saat terkejut mendengar sesuatu:", "", "えっ", "どうぞ", "そう"},
+                {"Apa artinya?", "えっ", "eh? (terkejut)", "silakan", "terima kasih"}
+        }, "えっ menunjukkan rasa terkejut.");
+        add(quiz, new String[][]{
+                {"Diucapkan saat tiba-tiba menyadari sesuatu:", "", "あ", "どうも", "そう"}
+        }, "あ diucapkan saat baru sadar.");
+        add(quiz, new String[][]{
+                {"Ucapan terima kasih yang paling sopan:", "", "どうも ありがとう ございます。", "どうも。", "どうぞ。"},
+                {"Menerima oleh-oleh, Anda berkata:", "おみやげです。どうぞ。", "どうも ありがとう ございます。", "ちがいます。", "こちらこそ。"}
+        }, "どうも ありがとう ございます dipakai untuk berterima kasih dengan sopan.");
+        add(quiz, new String[][]{
+                {"Membalas salam ini:", "どうぞ よろしく おねがいします。", "こちらこそ よろしく おねがいします。", "そうですか。", "ちがいます。"},
+                {"Apa artinya?", "こちらこそ", "saya juga (membalas salam)", "yang ini saja", "silakan masuk"}
+        }, "こちらこそ dipakai untuk membalas salam.");
+        add(quiz, new String[][]{
+                {"Teman memberi tahu bahwa payung itu milik Ali. Tanggapan Anda:", "それは アリさんの かさです。", "そうですか。", "どうぞ。", "これから おせわに なります。"},
+                {"Mempersilakan tamu minum kopi:", "", "コーヒーです。どうぞ。", "コーヒーです。どうも。", "コーヒーですか。そうです。"}
+        }, "そうですか menerima informasi, どうぞ mempersilakan.");
         return quiz;
     }
 
