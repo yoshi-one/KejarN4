@@ -8,27 +8,20 @@ import javafx.scene.control.Label;
 
 public class MainController {
 
-    @FXML
-    private Label pageTitle;
-
-    @FXML
-    private Label pageText;
-
-    @FXML
-    private Parent materialPane;
-
-    @FXML
-    private Button dashboardButton;
-
-    @FXML
-    private Button materiButton;
+    @FXML private Label pageTitle;
+    @FXML private Label pageText;
+    @FXML private Parent materialPane;
+    @FXML private Parent kotobaPane;
+    @FXML private Button dashboardButton;
+    @FXML private Button materiButton;
+    @FXML private Button kotobaButton;
 
     private Button activeButton;
 
     @FXML
     private void initialize() {
         activeButton = dashboardButton;
-        showMaterial(false);
+        showPage(activeButton);
     }
 
     @FXML
@@ -40,13 +33,17 @@ public class MainController {
         activeButton = clickedButton;
 
         pageTitle.setText(clickedButton.getText());
-        showMaterial(clickedButton == materiButton);
+        showPage(clickedButton);
     }
 
-    private void showMaterial(boolean show) {
-        materialPane.setVisible(show);
-        materialPane.setManaged(show);
-        pageText.setVisible(!show);
-        pageText.setManaged(!show);
+    private void showPage(Button button) {
+        setShown(materialPane, button == materiButton);
+        setShown(kotobaPane, button == kotobaButton);
+        setShown(pageText, button != materiButton && button != kotobaButton);
+    }
+
+    private void setShown(Parent page, boolean shown) {
+        page.setVisible(shown);
+        page.setManaged(shown);
     }
 }

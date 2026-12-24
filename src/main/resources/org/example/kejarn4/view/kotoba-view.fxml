@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.ListView?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+
+<VBox xmlns="http://javafx.com/javafx/21"
+      xmlns:fx="http://javafx.com/fxml/1"
+      fx:controller="org.example.kejarn4.controller.KotobaController"
+      spacing="10">
+
+    <HBox spacing="10">
+        <ComboBox fx:id="lessonFilter"/>
+        <TextField fx:id="searchField" promptText="Cari: Jepang, romaji, atau arti"
+                   HBox.hgrow="ALWAYS"/>
+    </HBox>
+    <Label fx:id="countLabel" styleClass="page-text"/>
+    <ListView fx:id="wordList" styleClass="lesson-list" VBox.vgrow="ALWAYS"/>
+</VBox>
