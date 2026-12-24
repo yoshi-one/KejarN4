@@ -6,7 +6,8 @@ import java.util.Optional;
 /** Daftar bab yang materinya sudah tersedia. */
 public final class LessonRegistry {
     private static final Map<Integer, LessonContent> LESSONS = Map.of(
-            1, new Lesson01()
+            1, new Lesson01(),
+            2, new Lesson02()
     );
 
     private LessonRegistry() {

@@ -1,11 +1,6 @@
 package org.example.kejarn4.service;
-
-import java.util.ArrayList;
-import java.util.HashMap;
-import java.util.List;
-import java.util.Map;
-import java.util.regex.Matcher;
-import java.util.regex.Pattern;
+import java.util.*;
+import java.util.regex.*;
 
 public final class Romaji {
     private static final Map<String, String> TABLE = new HashMap<>();
@@ -70,7 +65,8 @@ public final class Romaji {
                 .replaceAll("(?<=.)ください$", " ください")
                 .replaceAll("(?<=.)じゃ$", " じゃ")
                 .replaceAll("(?<=.)[はへを]$", " $0")
-                .replaceAll("(?<=..)[のも]$", " $0");
+                .replaceAll("(?<=..)[のも]$", " $0")
+                .replaceAll("(?<=..)の(?= です|じゃ| じゃ)", " の");
 
         List<String> words = new ArrayList<>();
         for (String part : spaced.split(" ")) {
