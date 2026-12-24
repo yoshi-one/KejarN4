@@ -12,9 +12,11 @@ public class MainController {
     @FXML private Label pageText;
     @FXML private Parent materialPane;
     @FXML private Parent kotobaPane;
+    @FXML private Parent flashcardPane;
     @FXML private Button dashboardButton;
     @FXML private Button materiButton;
     @FXML private Button kotobaButton;
+    @FXML private Button flashcardButton;
 
     private Button activeButton;
 
@@ -39,7 +41,9 @@ public class MainController {
     private void showPage(Button button) {
         setShown(materialPane, button == materiButton);
         setShown(kotobaPane, button == kotobaButton);
-        setShown(pageText, button != materiButton && button != kotobaButton);
+        setShown(flashcardPane, button == flashcardButton);
+        setShown(pageText, button != materiButton && button != kotobaButton
+                && button != flashcardButton);
     }
 
     private void setShown(Parent page, boolean shown) {

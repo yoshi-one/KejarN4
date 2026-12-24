@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.ProgressBar?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+
+<VBox xmlns="http://javafx.com/javafx/21"
+      xmlns:fx="http://javafx.com/fxml/1"
+      fx:controller="org.example.kejarn4.controller.FlashcardController"
+      spacing="14">
+
+    <ComboBox fx:id="lessonChoice"/>
+    <ProgressBar fx:id="progressBar" progress="0" maxWidth="Infinity"/>
+    <Label fx:id="progressLabel" styleClass="page-text"/>
+    <Button fx:id="card" onAction="#handleFlip" styleClass="flashcard"
+            maxWidth="Infinity" prefHeight="260" wrapText="true" textAlignment="CENTER"/>
+    <HBox spacing="12" alignment="CENTER">
+        <Button fx:id="againButton" text="Ulangi lagi" onAction="#handleAgain"
+                styleClass="back-button"/>
+        <Button fx:id="knownButton" text="Sudah hafal" onAction="#handleKnown"
+                styleClass="back-button"/>
+        <Button text="Mulai dari awal" onAction="#handleRestart" styleClass="back-button"/>
+    </HBox>
+</VBox>

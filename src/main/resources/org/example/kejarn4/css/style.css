@@ -146,3 +146,11 @@
     -fx-text-fill: #2F2F2F;
     -fx-cursor: hand;
 }
+
+.flashcard {
+    -fx-background-color: white;
+    -fx-background-radius: 16;
+    -fx-text-fill: #2F2F2F;
+    -fx-font-size: 28px;
+    -fx-cursor: hand;
+}

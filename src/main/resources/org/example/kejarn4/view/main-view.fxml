@@ -24,7 +24,7 @@
                     styleClass="menu-button" maxWidth="Infinity"/>
             <Button text="Tata Bahasa (Bunpou)" onAction="#handleMenuClick"
                     styleClass="menu-button" maxWidth="Infinity"/>
-            <Button text="Flashcard" onAction="#handleMenuClick"
+            <Button fx:id="flashcardButton" text="Flashcard" onAction="#handleMenuClick"
                     styleClass="menu-button" maxWidth="Infinity"/>
             <Button text="Latihan dan Evaluasi" onAction="#handleMenuClick"
                     styleClass="menu-button" maxWidth="Infinity"/>
@@ -44,6 +44,7 @@
                    styleClass="page-text"/>
             <fx:include fx:id="materialPane" source="material-view.fxml" VBox.vgrow="ALWAYS"/>
             <fx:include fx:id="kotobaPane" source="kotoba-view.fxml" VBox.vgrow="ALWAYS"/>
+            <fx:include fx:id="flashcardPane" source="flashcard-view.fxml" VBox.vgrow="ALWAYS"/>
         </VBox>
     </center>
 </BorderPane>
