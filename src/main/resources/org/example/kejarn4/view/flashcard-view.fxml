@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
 <?import javafx.scene.control.Button?>
+<?import javafx.scene.control.CheckBox?>
 <?import javafx.scene.control.ComboBox?>
 <?import javafx.scene.control.Label?>
 <?import javafx.scene.control.ProgressBar?>
@@ -12,7 +13,13 @@
       fx:controller="org.example.kejarn4.controller.FlashcardController"
       spacing="14">
 
-    <ComboBox fx:id="lessonChoice"/>
+    <HBox spacing="16" alignment="CENTER_LEFT">
+        <ComboBox fx:id="lessonChoice"/>
+        <CheckBox fx:id="reverseCheck" text="Mode terbalik" onAction="#handleOption"
+                  styleClass="page-text"/>
+        <CheckBox fx:id="hideRomajiCheck" text="Sembunyikan romaji" onAction="#handleOption"
+                  styleClass="page-text"/>
+    </HBox>
     <ProgressBar fx:id="progressBar" progress="0" maxWidth="Infinity"/>
     <Label fx:id="progressLabel" styleClass="page-text"/>
     <Button fx:id="card" onAction="#handleFlip" styleClass="flashcard"
@@ -22,6 +29,6 @@
                 styleClass="back-button"/>
         <Button fx:id="knownButton" text="Sudah hafal" onAction="#handleKnown"
                 styleClass="back-button"/>
-        <Button text="Mulai dari awal" onAction="#handleRestart" styleClass="back-button"/>
+        <Button text="Reset hafalan bab ini" onAction="#handleReset" styleClass="back-button"/>
     </HBox>
 </VBox>

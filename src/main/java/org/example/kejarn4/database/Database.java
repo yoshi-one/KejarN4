@@ -31,6 +31,9 @@ public final class Database {
             statement.execute("CREATE TABLE IF NOT EXISTS used_question ("
                     + "lesson INTEGER NOT NULL, question_key TEXT NOT NULL, "
                     + "PRIMARY KEY (lesson, question_key))");
+            statement.execute("CREATE TABLE IF NOT EXISTS known_card ("
+                    + "lesson INTEGER NOT NULL, word TEXT NOT NULL, "
+                    + "PRIMARY KEY (lesson, word))");
         }
         return connection;
     }
