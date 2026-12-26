@@ -51,38 +51,83 @@ public class Lesson01 implements LessonContent {
     @Override
     public List<GrammarPoint> grammarPoints() {
         return List.of(
-                new GrammarPoint("N1 は N2 です",
-                        "Artinya \"N1 adalah N2\". は menandai topik dan dibaca \"wa\". "
-                                + "です membuat kalimat terdengar sopan.",
-                        List.of(s("わたしは がくせいです。", "Saya pelajar."),
-                                s("サリさんは いしゃです。", "Sari dokter."))),
-                new GrammarPoint("N1 は N2 じゃ ありません",
-                        "Bentuk negatif です. じゃ dipakai dalam percakapan, では lebih resmi.",
+                new GrammarPoint("1. N1 は N2 です",
+                        "ARTI\n"
+                                + "N1 adalah N2.\n\n"
+                                + "BAGIAN KALIMAT\n"
+                                + "• は menandai topik, yaitu hal yang dibicarakan. Dibaca \"wa\".\n"
+                                + "• です diletakkan di akhir, membuat kalimat sopan.\n\n"
+                                + "DIPAKAI UNTUK\n"
+                                + "Menyebut nama, pekerjaan, kebangsaan, dan umur.\n\n"
+                                + "TIPS\n"
+                                + "Jika topiknya sudah jelas, わたしは sering dihilangkan.\n\n"
+                                + "KESALAHAN UMUM\n"
+                                + "Urutan Jepang: topik dulu, です paling akhir. です tidak diletakkan di tengah.",
+                        List.of(s("わたしは サリです。", "Saya Sari."),
+                                s("わたしは がくせいです。", "Saya pelajar."),
+                                s("サリさんは インドネシアじんです。", "Sari orang Indonesia."),
+                                s("わたしは はたちです。", "Saya 20 tahun."))),
+                new GrammarPoint("2. N1 は N2 じゃ ありません",
+                        "ARTI\n"
+                                + "N1 bukan N2. Ini bentuk negatif dari です.\n\n"
+                                + "DUA BENTUK\n"
+                                + "• じゃ ありません: percakapan sehari-hari.\n"
+                                + "• では ありません: resmi atau tulisan. では dibaca \"dewa\".\n\n"
+                                + "CARA MEMBUAT\n"
+                                + "Ganti です dengan じゃ ありません.\n\n"
+                                + "KESALAHAN UMUM\n"
+                                + "じゃ ありません です salah, karena です sudah diganti.",
                         List.of(s("わたしは せんせいじゃ ありません。", "Saya bukan guru."),
-                                s("リナさんは がくせいでは ありません。", "Rina bukan pelajar."))),
-                new GrammarPoint("N1 は N2 ですか",
-                        "か menjadikan kalimat sebagai pertanyaan. Jawab dengan はい atau いいえ. "
-                                + "Kata tanya seperti だれ diletakkan di posisi jawabannya.",
-                        List.of(s("アリさんは エンジニアですか。 …はい、エンジニアです。",
-                                        "Apakah Ali insinyur? …Ya, insinyur."),
-                                s("あの かたは どなたですか。", "Siapa beliau?"),
-                                s("ディアさんは なんさいですか。 …はたちです。",
-                                        "Berapa umur Dia? …20 tahun. (はたち bacaan khusus)"))),
-                new GrammarPoint("N も",
-                        "Berarti \"juga\". も menggantikan は jika keterangannya sama.",
-                        List.of(s("ブディさんは がくせいです。わたしも がくせいです。",
-                                "Budi pelajar. Saya juga pelajar."))),
-                new GrammarPoint("N1 の N2",
-                        "の menghubungkan dua kata benda. Di sini N1 menunjukkan "
-                                + "lembaga atau kelompok tempat N2 berada.",
+                                s("アリさんは いしゃでは ありません。", "Ali bukan dokter."))),
+                new GrammarPoint("3. N1 は N2 ですか",
+                        "ARTI\n"
+                                + "Apakah N1 itu N2?\n\n"
+                                + "CARA MEMBUAT\n"
+                                + "Tambahkan か di akhir. Urutan kata tidak berubah. Intonasi naik.\n\n"
+                                + "A. PERTANYAAN YA ATAU TIDAK\n"
+                                + "Ya: はい、N2 です。\n"
+                                + "Tidak: いいえ、N2 じゃ ありません。\n\n"
+                                + "B. PERTANYAAN DENGAN KATA TANYA\n"
+                                + "Kata tanya (だれ, どなた, なんさい) diletakkan di posisi jawabannya. "
+                                + "Jawabannya tanpa はい atau いいえ.",
+                        List.of(s("サリさんは がくせいですか。 …はい、がくせいです。",
+                                        "Apakah Sari pelajar? …Ya, pelajar."),
+                                s("アリさんは いしゃですか。 …いいえ、いしゃじゃ ありません。",
+                                        "Apakah Ali dokter? …Bukan."),
+                                s("あの かたは どなたですか。 …たなかさんです。",
+                                        "Siapa beliau? …Sdr. Tanaka."))),
+                new GrammarPoint("4. N も",
+                        "ARTI\n"
+                                + "N juga.\n\n"
+                                + "CARA PAKAI\n"
+                                + "も menggantikan は ketika keterangannya sama dengan kalimat sebelumnya.\n\n"
+                                + "KESALAHAN UMUM\n"
+                                + "• わたしはも salah, は harus dibuang.\n"
+                                + "• Jika keterangannya berbeda, tetap pakai は.",
+                        List.of(s("サリさんは がくせいです。アリさんも がくせいです。",
+                                        "Sari pelajar. Ali juga pelajar."),
+                                s("サリさんは がくせいです。アリさんは いしゃです。",
+                                        "Sari pelajar. Ali dokter. (berbeda, pakai は)"))),
+                new GrammarPoint("5. N1 の N2",
+                        "ARTI\n"
+                                + "の menghubungkan dua kata benda. N1 menerangkan N2.\n\n"
+                                + "DI BAB INI\n"
+                                + "N1 adalah lembaga atau perusahaan tempat N2 berada.\n\n"
+                                + "URUTAN\n"
+                                + "Terbalik dari bahasa Indonesia: だいがくの せんせい = dosen universitas. "
+                                + "Kata pokoknya ada di belakang.",
                         List.of(s("わたしは だいがくの がくせいです。", "Saya mahasiswa universitas."),
-                                s("あの ひとは びょういんの いしゃです。",
-                                        "Orang itu dokter di rumah sakit."))),
-                new GrammarPoint("～さん",
-                        "Dipakai setelah nama orang lain, tidak untuk diri sendiri. "
-                                + "Jika tahu namanya, さん lebih sopan daripada あなた.",
-                        List.of(s("サリさんは かいしゃいんですか。",
-                                "Apakah Sari karyawan perusahaan?")))
+                                s("ブディさんは IMCの しゃいんです。", "Budi karyawan IMC."))),
+                new GrammarPoint("6. ～さん",
+                        "FUNGSI\n"
+                                + "Panggilan sopan di belakang nama, untuk laki-laki maupun perempuan.\n\n"
+                                + "ATURAN\n"
+                                + "• Tidak dipakai untuk diri sendiri.\n"
+                                + "• Anak kecil bisa dipanggil ～ちゃん.\n"
+                                + "• Jika tahu namanya, sebut nama + さん, jangan あなた.",
+                        List.of(s("こちらは たなかさんです。", "Ini Sdr. Tanaka."),
+                                s("サリさんは がくせいですか。",
+                                        "Apakah Anda pelajar? (berbicara kepada Sari)")))
         );
     }
 

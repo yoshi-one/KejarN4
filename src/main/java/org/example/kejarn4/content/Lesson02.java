@@ -49,39 +49,90 @@ public class Lesson02 implements LessonContent {
     @Override
     public List<GrammarPoint> grammarPoints() {
         return List.of(
-                g("これ／それ／あれ",
-                        "Kata tunjuk yang berdiri sendiri. これ dekat pembicara, それ dekat lawan bicara, "
-                                + "あれ jauh dari keduanya.",
-                        s("これは じしょです。", "Ini kamus."), s("あれは なんですか。", "Itu apa?")),
-                g("この／その／あの ＋ N",
-                        "Harus diikuti kata benda. Jaraknya sama dengan これ, それ, dan あれ.",
-                        s("この かさは わたしのです。", "Payung ini punya saya."),
-                        s("その かばんは だれのですか。", "Tas itu punya siapa?")),
-                g("そうです／ちがいます",
-                        "Untuk menjawab pertanyaan berakhiran kata benda. Jika salah, pakai ちがいます "
-                                + "atau sebutkan jawaban yang benar.",
-                        s("それは めいしですか。 …はい、そうです。", "Apakah itu kartu nama? …Ya, betul."),
-                        s("それは ノートですか。 …いいえ、ちがいます。", "Apakah itu buku tulis? …Bukan.")),
-                g("S1 か、S2 か",
-                        "Menanyakan pilihan. Jawab langsung pilihannya tanpa はい atau いいえ.",
-                        s("これは ほんですか、ざっしですか。 …ざっしです。",
-                                "Ini buku atau majalah? …Majalah.")),
-                g("N1 の N2",
-                        "N1 bisa menjelaskan isi N2 atau menunjukkan pemiliknya.",
-                        s("これは くるまの ざっしです。", "Ini majalah mobil."),
-                        s("それは わたしの かぎです。", "Itu kunci saya.")),
-                g("の sebagai pengganti benda",
-                        "Jika bendanya sudah jelas, cukup katakan pemilik + の. Tidak dipakai untuk "
-                                + "menggantikan orang.",
-                        s("あれは だれの かさですか。 …サリさんのです。",
-                                "Itu payung siapa? …Punya Sari.")),
-                g("お～",
-                        "お di depan kata benda membuat ucapan lebih sopan.",
+                g("1. これ／それ／あれ",
+                        "ARTI\n"
+                                + "• これ = ini, benda dekat pembicara.\n"
+                                + "• それ = itu, benda dekat lawan bicara.\n"
+                                + "• あれ = itu, benda jauh dari keduanya.\n\n"
+                                + "CARA PAKAI\n"
+                                + "Berdiri sendiri sebagai kata benda: これは N です。\n\n"
+                                + "TANYA JAWAB\n"
+                                + "Jika ditanya dengan それ, benda itu dekat Anda, jadi jawab dengan これ. "
+                                + "Jika keduanya dekat benda itu, sama-sama memakai これ.",
+                        s("これは じしょです。", "Ini kamus."),
+                        s("それは なんですか。 …これは カメラです。", "Itu apa? …Ini kamera."),
+                        s("あれは くるまです。", "Itu mobil. (jauh)")),
+                g("2. この／その／あの ＋ N",
+                        "ARTI\n"
+                                + "N ini, N itu. Jaraknya sama dengan これ, それ, あれ.\n\n"
+                                + "BEDANYA\n"
+                                + "この harus diikuti kata benda. これ tidak boleh.\n\n"
+                                + "KESALAHAN UMUM\n"
+                                + "• これ ほん salah, yang benar この ほん.\n"
+                                + "• このは salah, karena tidak ada kata bendanya.",
+                        s("この ほんは わたしのです。", "Buku ini punya saya."),
+                        s("その かばんは だれのですか。", "Tas itu punya siapa?"),
+                        s("あの ひとは だれですか。", "Siapa orang itu?")),
+                g("3. そうです／ちがいます",
+                        "DIPAKAI KAPAN\n"
+                                + "Menjawab pertanyaan ya atau tidak yang berakhiran kata benda.\n\n"
+                                + "JAWABAN\n"
+                                + "• Benar: はい、そうです。\n"
+                                + "• Salah: いいえ、ちがいます。\n"
+                                + "• Atau sebutkan yang benar: いいえ、ノートです。\n\n"
+                                + "CATATAN\n"
+                                + "そうです tidak dipakai untuk menjawab pertanyaan kata sifat atau kata kerja.",
+                        s("それは じしょですか。 …はい、そうです。", "Apakah itu kamus? …Ya, betul."),
+                        s("それは ボールペンですか。 …いいえ、ちがいます。", "Apakah itu bolpoin? …Bukan.")),
+                g("4. S1 か、S2 か (pilihan)",
+                        "ARTI\n"
+                                + "Apakah S1 atau S2?\n\n"
+                                + "CARA PAKAI\n"
+                                + "Ucapkan dua kalimat tanya berurutan.\n\n"
+                                + "CARA MENJAWAB\n"
+                                + "Langsung sebut pilihannya. Tanpa はい atau いいえ.",
+                        s("これは ほんですか、ノートですか。 …ノートです。",
+                                "Ini buku atau buku tulis? …Buku tulis."),
+                        s("あれは テレビですか、コンピューターですか。 …テレビです。",
+                                "Itu televisi atau komputer? …Televisi.")),
+                g("5. N1 の N2 (isi dan pemilik)",
+                        "DUA ARTI\n"
+                                + "A. Isi atau jenis: くるまの ざっし = majalah tentang mobil.\n"
+                                + "B. Pemilik: わたしの かぎ = kunci saya.\n\n"
+                                + "PERTANYAANNYA\n"
+                                + "• Isi atau jenis: なんの\n"
+                                + "• Pemilik: だれの",
+                        s("これは なんの ざっしですか。 …カメラの ざっしです。",
+                                "Ini majalah apa? …Majalah kamera."),
+                        s("それは だれの かぎですか。 …わたしの かぎです。",
+                                "Itu kunci siapa? …Kunci saya.")),
+                g("6. の sebagai pengganti benda",
+                        "FUNGSI\n"
+                                + "Jika bendanya sudah jelas, tidak perlu diulang: pemilik + の.\n\n"
+                                + "PERUBAHAN\n"
+                                + "わたしの かさです menjadi わたしのです.\n\n"
+                                + "BATASAN\n"
+                                + "Hanya untuk benda, tidak untuk orang.",
+                        s("この かさは サリさんのです。", "Payung ini punya Sari."),
+                        s("それは わたしのじゃ ありません。", "Itu bukan punya saya.")),
+                g("7. お～",
+                        "FUNGSI\n"
+                                + "Ditambahkan di depan kata benda agar ucapan terdengar sopan dan halus.\n\n"
+                                + "CONTOH\n"
+                                + "みやげ menjadi おみやげ.\n\n"
+                                + "CATATAN\n"
+                                + "Tidak semua kata bisa diberi お, jadi hafalkan per kata.",
                         s("おみやげです。どうぞ。", "Ini oleh-oleh. Silakan.")),
-                g("そうですか",
-                        "Menandakan sudah menerima informasi baru. Diucapkan dengan nada turun.",
-                        s("この ノートは アリさんのです。 …そうですか。",
-                                "Buku tulis ini punya Ali. …Oh, begitu."))
+                g("8. そうですか",
+                        "ARTI\n"
+                                + "Oh, begitu.\n\n"
+                                + "CARA PAKAI\n"
+                                + "Menanggapi informasi yang baru diketahui. Intonasinya turun.\n\n"
+                                + "BEDAKAN\n"
+                                + "• そうです = betul (membenarkan).\n"
+                                + "• そうですか = oh, begitu (menerima informasi).",
+                        s("この かさは アリさんのです。 …そうですか。",
+                                "Payung ini punya Ali. …Oh, begitu."))
         );
     }
 

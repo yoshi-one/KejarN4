@@ -110,6 +110,11 @@ public final class Romaji {
             if (romaji == null) {
                 romaji = TABLE.getOrDefault(String.valueOf(c), String.valueOf(c));
             }
+            // ん sebelum vokal atau y ditulis n' agar tidak salah baca
+            if (!result.isEmpty() && result.charAt(result.length() - 1) == 'n'
+                    && "aiueoy".indexOf(romaji.charAt(0)) >= 0) {
+                result.append('\'');
+            }
             if (doubleNext) {
                 result.append(romaji.startsWith("ch") ? 't' : romaji.charAt(0));
                 doubleNext = false;

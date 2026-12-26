@@ -64,6 +64,11 @@ public class Lesson03 implements LessonContent {
                         "N1 berupa negara atau perusahaan pembuat. Tanyakan dengan どこの.",
                         s("これは どこの くつですか。 …イタリアの くつです。",
                                 "Ini sepatu buatan mana? …Buatan Italia.")),
+                g("こ・そ・あ・ど",
+                        "こ dekat pembicara, そ dekat lawan bicara, あ jauh dari keduanya, ど untuk bertanya.",
+                        s("これ、それ、あれ、どれ", "benda"),
+                        s("ここ、そこ、あそこ、どこ", "tempat"),
+                        s("こちら、そちら、あちら、どちら", "arah atau tempat (sopan)")),
                 g("お～",
                         "お menunjukkan rasa hormat pada hal milik lawan bicara.",
                         s("おくに", "negara Anda")),
@@ -163,6 +168,15 @@ public class Lesson03 implements LessonContent {
                 {"Berterima kasih secara singkat:", "", "どうも。", "じゃ。", "いくら。"},
                 {"Jawaban yang tepat:", "この ネクタイは いくらですか。", "せんえんです。", "さんがいです。", "フランスのです。"}
         }, "Pilih ungkapan sesuai situasinya.");
+        // Tabel こ・そ・あ・ど: 6 soal
+        add(quiz, new String[][]{
+                {"Kelompok untuk bertanya:", "", "ど", "こ", "そ"},
+                {"Kelompok untuk yang dekat lawan bicara:", "", "そ", "こ", "あ"},
+                {"Lengkapi urutan:", "これ、それ、あれ、___", "どれ", "どこ", "どちら"},
+                {"Lengkapi urutan:", "ここ、そこ、___、どこ", "あそこ", "あれ", "あちら"},
+                {"Lengkapi urutan:", "こちら、___、あちら、どちら", "そちら", "そこ", "それ"},
+                {"Kata tanya untuk benda (tiga pilihan atau lebih):", "", "どれ", "どこ", "どちら"}
+        }, "こ, そ, あ menunjukkan jarak; ど dipakai untuk bertanya.");
         return quiz;
     }
 
