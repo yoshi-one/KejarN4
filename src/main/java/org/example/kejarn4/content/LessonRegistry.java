@@ -7,7 +7,8 @@ import java.util.Optional;
 public final class LessonRegistry {
     private static final Map<Integer, LessonContent> LESSONS = Map.of(
             1, new Lesson01(),
-            2, new Lesson02()
+            2, new Lesson02(),
+            3, new Lesson03()
     );
 
     private LessonRegistry() {
