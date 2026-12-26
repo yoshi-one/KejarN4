@@ -22,7 +22,7 @@
                     styleClass="menu-button" maxWidth="Infinity"/>
             <Button fx:id="kotobaButton" text="Kosakata (Kotoba)" onAction="#handleMenuClick"
                     styleClass="menu-button" maxWidth="Infinity"/>
-            <Button text="Tata Bahasa (Bunpou)" onAction="#handleMenuClick"
+            <Button fx:id="bunpouButton" text="Tata Bahasa (Bunpou)" onAction="#handleMenuClick"
                     styleClass="menu-button" maxWidth="Infinity"/>
             <Button fx:id="flashcardButton" text="Flashcard" onAction="#handleMenuClick"
                     styleClass="menu-button" maxWidth="Infinity"/>
@@ -44,6 +44,7 @@
                    styleClass="page-text"/>
             <fx:include fx:id="materialPane" source="material-view.fxml" VBox.vgrow="ALWAYS"/>
             <fx:include fx:id="kotobaPane" source="kotoba-view.fxml" VBox.vgrow="ALWAYS"/>
+            <fx:include fx:id="bunpouPane" source="bunpou-view.fxml" VBox.vgrow="ALWAYS"/>
             <fx:include fx:id="flashcardPane" source="flashcard-view.fxml" VBox.vgrow="ALWAYS"/>
         </VBox>
     </center>
