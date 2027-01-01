@@ -8,7 +8,9 @@ public final class LessonRegistry {
     private static final Map<Integer, LessonContent> LESSONS = Map.of(
             1, new Lesson01(),
             2, new Lesson02(),
-            3, new Lesson03()
+            3, new Lesson03(),
+            4, new Lesson04(),
+            5, new Lesson05()
     );
 
     private LessonRegistry() {
