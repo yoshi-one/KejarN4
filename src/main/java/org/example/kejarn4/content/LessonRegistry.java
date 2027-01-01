@@ -10,7 +10,8 @@ public final class LessonRegistry {
             2, new Lesson02(),
             3, new Lesson03(),
             4, new Lesson04(),
-            5, new Lesson05()
+            5, new Lesson05(),
+            6, new Lesson06()
     );
 
     private LessonRegistry() {

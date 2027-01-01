@@ -61,9 +61,9 @@ public final class Romaji {
         String spaced = word
                 .replaceAll("(?<=ます|ません|ました|でした)か$", " か")
                 .replaceAll("へも$", " へ も")
-                .replaceAll("(?<=しゃ|てつ|せん|ひこうき|ふね)で$", " で")
+                .replaceAll("(?<=しゃ|てつ|せん|ひこうき|ふね|えき|みせ|にわ|うち|どう|どこ)で$", " で")
                 .replaceAll("(?<=ともだち|かぞく|だれ|かれ|かのじょ)と$", " と")
-                .replaceAll("(?<=っか|つか|のか|たち|がつ|にち)に$", " に")
+                .replaceAll("(?<=っか|つか|のか|たち|がつ|にち|ともだち)に$", " に")
                 .replaceAll("(?<=.)です", " です")
                 .replace("ですか", "です か")
                 .replaceAll("(?<=.)では$", " では")
