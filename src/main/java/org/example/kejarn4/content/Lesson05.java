@@ -155,12 +155,15 @@ public class Lesson05 implements LessonContent {
     @Override
     public List<Sentence> conversation() {
         return List.of(
-                s("サリ：らいしゅう どこへ いきますか。", "Minggu depan pergi ke mana?"),
-                s("たなか：おおさかじょうへ いきます。", "Ke Istana Osaka."),
-                s("サリ：いいですね。だれと いきますか。", "Asyik, ya. Dengan siapa?"),
-                s("たなか：かぞくと いきます。", "Dengan keluarga."),
+                s("サリ：にちようび どこへ いきましたか。", "Hari Minggu pergi ke mana?"),
+                s("たなか：どこも いきませんでした。", "Saya tidak ke mana-mana."),
+                s("サリ：そうですか。らいしゅうは やすみですね。", "Begitu. Minggu depan libur, ya."),
+                s("たなか：そうですね。", "Iya, betul."),
+                s("サリ：いつ おおさかじょうへ いきますか。", "Kapan pergi ke Istana Osaka?"),
+                s("たなか：どようびに かぞくと いきます。", "Hari Sabtu, bersama keluarga."),
                 s("サリ：なんで いきますか。", "Naik apa?"),
-                s("たなか：でんしゃで いきます。", "Naik kereta."));
+                s("たなか：でんしゃで いきます。ごごは バスで かえりますよ。",
+                        "Naik kereta. Sorenya saya pulang naik bus, lho."));
     }
 
     @Override
@@ -186,7 +189,7 @@ public class Lesson05 implements LessonContent {
                 {"Bentuk lampau negatif:", "きます", "きませんでした", "きません", "きました"},
                 {"\"Saya tidak pergi ke mana pun.\"", "", "どこへも いきません。", "どこへも いきます。", "どこへ いきません。"},
                 {"\"Tidak ada yang datang.\"", "", "だれも きませんでした。", "だれも きました。", "だれと きませんでした。"},
-                {"\"Saya tidak makan atau membeli apa pun\" memakai:", "", "なにも", "なにで", "なにと"},
+                {"\"Tidak ada seorang pun\" memakai:", "", "だれも", "だれと", "だれで"},
                 {"Jawaban yang tepat:", "どこへ いきますか。", "スーパーへ いきます。", "スーパーで いきます。", "スーパーと いきます。"},
                 {"Tidak pergi:", "にちようび どこへ いきましたか。", "どこも いきませんでした。", "どこも いきました。", "どこへ いきません。"},
                 {"Menanyakan tujuan:", "", "どこへ いきますか。", "どこで いきますか。", "いつへ いきますか。"},
@@ -235,6 +238,24 @@ public class Lesson05 implements LessonContent {
                 {"\"Ulang tahun saya 8 Juni.\"", "", "たんじょうびは ろくがつ ようかです。", "たんじょうびは ろくがつ よっかです。", "たんじょうびは はちがつ むいかです。"},
                 {"Jawaban yang tepat:", "たんじょうびは いつですか。", "ごがつ いつかです。", "ごじです。", "ごばんせんです。"}
         }, "Hafalkan bacaan khusus bulan dan tanggal.");
+        // Tambahan どこも, よ, そうですね: 15 soal
+        add(quiz, new String[][]{
+                {"Isi bagian kosong.", "どこ ___ いきません。", "も", "で", "と"},
+                {"Isi bagian kosong.", "だれ ___ きませんでした。", "も", "へ", "で"},
+                {"Lengkapi:", "きのうは どこも ___ 。", "いきませんでした", "いきました", "いきます"},
+                {"\"Besok saya tidak ke mana-mana.\"", "", "あした どこも いきません。", "あした どこも いきます。", "あした どこも いきませんでした。"},
+                {"\"Kemarin tidak ada yang datang.\"", "", "きのう だれも きませんでした。", "きのう だれも きません。", "きのう だれと きませんでした。"},
+                {"Lawan bicara belum tahu kereta itu ekspres:", "", "きゅうこうですよ。", "きゅうこうですか。", "きゅうこうですね。"},
+                {"Lengkapi:", "この でんしゃは こうしえんへ いきます ___ 。 (memberi tahu)", "よ", "か", "も"},
+                {"Fungsi よ:", "", "memberi informasi baru", "menanyakan pilihan", "menyatakan milik"},
+                {"Fungsi ね:", "", "meminta persetujuan", "memberi informasi baru", "menandai kendaraan"},
+                {"Tanggapan setuju:", "きょうは どようびですね。", "そうですね。", "そうですか。", "ちがいますか。"},
+                {"Tanggapan atas informasi baru:", "たなかさんは きょねん きましたよ。", "そうですか。", "どう いたしまして。", "いいえ、いきません。"},
+                {"Tanggapan setuju:", "らいしゅうは やすみですね。", "そうですね。", "いつですか。", "どこへも。"},
+                {"Arti そうですね:", "", "ya, betul (setuju)", "oh, begitu (baru tahu)", "bukan begitu"},
+                {"Menjawab pertanyaan:", "あの でんしゃは こうしえんへ いきますか。", "いいえ、いきません。つぎの ふつうですよ。", "はい、いきません。", "いいえ、いきます。"},
+                {"Menjawab \"tidak ke mana-mana\":", "やすみに どこへ いきますか。", "どこも いきません。", "どこへ いきません。", "どこも いきます。"}
+        }, "Kata tanya + も diikuti negatif. よ memberi tahu, ね meminta persetujuan.");
         return quiz;
     }
 

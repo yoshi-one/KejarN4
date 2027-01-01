@@ -59,6 +59,7 @@ public final class Romaji {
     private static String readWord(String word) {
         // Pisahkan partikel dan akhiran agar mudah dibaca
         String spaced = word
+                .replaceAll("(?<=ます|ません|ました|でした)か$", " か")
                 .replaceAll("へも$", " へ も")
                 .replaceAll("(?<=しゃ|てつ|せん|ひこうき|ふね)で$", " で")
                 .replaceAll("(?<=ともだち|かぞく|だれ|かれ|かのじょ)と$", " と")
